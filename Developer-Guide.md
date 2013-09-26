@@ -4,7 +4,8 @@ Thanks for your interest in contributing to OpenLayers 3 development. Our
 preferred means of receiving contributions is through [pull
 requests](https://help.github.com/articles/using-pull-requests).  Make sure
 that your pull request follows our [pull request
-guidelines](#pull-request-guidelines) before submitting it.
+guidelines](https://github.com/openlayers/ol3/wiki/Developer-Guide#pull-request-guidelines)
+before submitting it.
 
 This page describes what you need to know to contribute code to ol3 as
 a developer.
