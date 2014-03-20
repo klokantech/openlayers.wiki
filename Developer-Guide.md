@@ -134,8 +134,7 @@ To run the examples  you first need to start the Plovr web server:
 
     $ ./build.py serve
 
-Then, either open one of the example html files from the `examples` directory
-directly in your browser, or start a simple web server, for example:
+Then, start a simple web server, for example:
 
     $ python -mSimpleHTTPServer
 
