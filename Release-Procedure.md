@@ -1,7 +1,5 @@
 This document is a work in progress.  When it is finalized, it should be included as a doc within the repository itself.
 
-## Release Procedure
-
 ### Tag
 
 Tag the release.  In a working copy of the openlayers/ol3 repo:
