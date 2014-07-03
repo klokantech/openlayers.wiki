@@ -22,6 +22,7 @@
  * [[Vector Data Representation for WebGL]]
  * [Roadmap](https://gist.github.com/bquartier/396db7918969f460a0d5)
  * [[Release 3.0.0]]
+ * [[cesium-integration]]
 
 ## Meetings
 
