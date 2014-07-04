@@ -51,4 +51,4 @@ This integration is developed in an open source layer built ontop of ol3js as ol
  * still preseve context synchronization
 * Smooth transition needs to know the elevation of the destination point of the camera
  * cesium provides an asynchronous method
- * cesium provides in a dev branch a specific method
+ * cesium provides in a dev branch a specific method. TDB: WHERE?
