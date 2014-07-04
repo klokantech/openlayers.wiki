@@ -21,8 +21,8 @@ Idea: Bring vector data the user interact with in 2d into 3d. Allow same styling
 Idea: use cesium picking information to get the coordinates in 3D. and send them back to the traditionnal transactional webservice
 http://cesiumjs.org/Cesium/Apps/Sandcastle/index.html?src=Picking.html&label=Showcases
 
-## Sahre same user interaction
-Idea: same keyboard shortcut to rotate a map in Ol3 as to rotate the globe in cesium.
+## Share the same user interaction
+Idea: same keyboard shortcut to rotate a map in ol3 as to rotate the globe in cesium.
 
 For now, we have:
 * rotation:
