@@ -49,3 +49,6 @@ This integration is developed in an open source layer built ontop of ol3js as ol
 * Save computing resources
  * disable rendering of the underlying map or globe if it's hidden by the overlayed one
  * still preseve context synchronization
+* Smooth transition needs to know the elevation of the destination point of the camera
+ * cesium provides an asynchronous method
+ * cesium provides in a dev branch a specific method
