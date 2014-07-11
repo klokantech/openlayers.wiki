@@ -27,6 +27,7 @@ Publish the release artifacts (examples and source) on the website.  In a workin
 
     # update the dependencies
     npm install
+
     # publish
     treeish=v3.0.0-beta.3 npm run deploy
 
