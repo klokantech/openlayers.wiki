@@ -48,4 +48,10 @@ Create the change log with: https://github.com/tschaub/github-changelog. For exa
     sudo npm install -g github-changelog
     gh-changelog --merged --owner openlayers --repo ol3 --since 2014-04-07 > changelog.md
 
+Alternative method:
+
+    git log --merges --abbrev-commit --format=format:'* %s %b - %an' v3.0.0-beta.2..v3.0.0-beta.3 | sed -r 's/Merge pull request (#[0-9]+) from \S* /\1 /' > /tmp/changelog
+
 Attach the `.zip` archive created above to the release page.
+
+    
