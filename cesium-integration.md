@@ -69,6 +69,7 @@ For now, we have:
 * rotation:
  * ol3js: `shift` - drag
  * cesiumjs: `control` - drag
+ * Google Earth (2D+3D) webmap: `control` - drag
 
 
 # Architecture
