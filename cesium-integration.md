@@ -7,7 +7,6 @@ Idea: A vector on the 2D map displays the view point and the view direction:
 See example with OpenLayers 2 and Google Earth plugin: http://plan.epfl.ch/?lang=en, click in the right menu on 3d. 2D and 3D are snychronized. 
 
 Question: How to get the same control feeling when manipulating the Ol3 view / the Cesium view?
-Uses cases are: stacked views or separated views like for EPFL.
 
 ## Smooth transition between 2d and 3d
 Idea: A la google map, share the bottom line and tilt. Forward and Backward.
