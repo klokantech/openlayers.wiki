@@ -10,11 +10,11 @@ We discussed using Stack Exchange rather than a Google Group for user questions,
 
 ### Bountysource
 
-We get more and more feature requests and bug reports from the user community. It may make sense to use something like <https://www.bountysource.com/>. @elemoine to look into that.
+We get more and more feature requests and bug reports from the user community. It may make sense to use something like <https://www.bountysource.com/>. [@elemoine](http://github.com/elemoine) to look into that.
 
 ### GitHub Issues and PRs
 
-A major tile rendering bug was reported: <https://github.com/openlayers/ol3/issues/2920>. @tschaub is going to look into it.
+A major tile rendering bug was reported: <https://github.com/openlayers/ol3/issues/2920>. [@tschaub](http://github.com/tschaub) is going to look into it.
 
 ## Agenda and meeting minutes for [2013-04-11](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=4&day=11&hour=16&min=0&sec=0&p1=75&p2=195)
 
