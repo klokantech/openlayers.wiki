@@ -1,5 +1,6 @@
 # Home
 
-The wiki was mainly used for discussion documents in the initial development phase, and is now largely outdated. The content is currently being reviewed and where still useful moved to the repo.
+* [[Meetings]] Meetings Minutes
+* [[Release-Procedure]]
 
-See https://github.com/openlayers/ol3/issues/2302
+Warning: the wiki includes discussion documents that may be outdated. Some documents include an **outdated** warning, but some probably don't, although they do include outdated materials.
