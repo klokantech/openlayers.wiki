@@ -1,3 +1,5 @@
+**Outdated!**
+
 # Build Tools Specs
 
 This page is a draft for specs for OL3 Build Tools. OL3 will be a big library, so it is crucial to provide efficient and convenient tools for creating custom builds.
