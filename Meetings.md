@@ -1,3 +1,21 @@
+## 2014-11-06 Meeting Summary
+
+### Code Sprint
+
+We plan to have a code sprint in April, 2015. It will be in Austria. The potential venue is: <https://www.jufa.eu/en/jufa-schladming/>. More information will be provided later.
+
+### Stack Exchange
+
+We discussed using Stack Exchange rather than a Google Group for user questions, and use a mailing list for dev discussions only. The OpenLayers core developers are going to start answering questions on Stack Exchange and see if it can work for OpenLayers.
+
+### Bountysource
+
+We get more and more feature requests and bug reports from the user community. It may make sense to use something like <https://www.bountysource.com/>. @elemoine to look into that.
+
+### GitHub Issues and PRs
+
+A major tile rendering bug was reported: <https://github.com/openlayers/ol3/issues/2920>. @tschaub is going to look into it.
+
 ## Agenda and meeting minutes for [2013-04-11](http://timeanddate.com/worldclock/meetingdetails.html?year=2013&month=4&day=11&hour=16&min=0&sec=0&p1=75&p2=195)
 
 * Alpha release
