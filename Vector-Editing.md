@@ -1,3 +1,5 @@
+**Outdated!**
+
 Assumptions:
 
  * User created vector layers may have many thousands of features.  During editing, it will be more efficient to frequently re-render a sketch layer with a subset of features involved in editing.
