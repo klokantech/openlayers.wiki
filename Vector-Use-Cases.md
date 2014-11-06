@@ -1,3 +1,5 @@
+**Outdated!**
+
 ## Vector Use Cases
 
 These use cases describe common scenarios for loading, rendering, and editing vector data.
