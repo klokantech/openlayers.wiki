@@ -1,5 +1,10 @@
 ## 2014-11-28 Meeting Summary
 
+
+### Code sprint
+
+The venue is secured. The participants so far are: Andreas Hocevar (Boundless), Bart van der Eijnden (Boundless), Éric Lemoine (Camptocamp), Guillaume Béraudo (Camptocamp), Tim Schaub (Planet labs), Tobias Sauerwein (Camptocamp). Others may attend, but they're not confirmed.
+
 ### MapQuest source bug
 
 Andreas found a bug in the MapQuest source. He expected a major bug in the tile renderer, but it turns out to just be a configuration error for the MapQuest OSM layer. Andreas created a PR: <https://github.com/openlayers/ol3/pull/2978>.
