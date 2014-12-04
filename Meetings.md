@@ -1,3 +1,13 @@
+## 2014-12-04 Meeting Summary
+
+### WebGL vector rendering
+
+Camptocamp's `webgl-point` branch is merged. The Camptocamp developers have started working on hit detection.
+
+### Releasing 3.1.0
+
+We discussed releasing 3.1.0. The plan is to cut the release before the Christmas break. We went through the issues and PRs that were open for 3.1.0 and did some triage. We're now down to 5 issues, which are more or loss blockers for the release: https://github.com/openlayers/ol3/milestones/v3.1.0.
+
 ## 2014-11-28 Meeting Summary
 
 
