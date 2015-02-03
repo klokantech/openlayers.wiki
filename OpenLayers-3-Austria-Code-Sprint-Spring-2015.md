@@ -38,8 +38,8 @@ We have reservations for 2 single rooms and 4 double rooms from March 29 to Apri
 * [Name], arrival [date], departure [date]
 
 ### Room 3 (double)
-* Bart van den Eijnden, 3/29, 4/4
-* Andreas Hocevar, 3/29, 4/4
+* Bart van den Eijnden, arrival 3/29, departure 4/4
+* Andreas Hocevar, arrival 3/29, departure 4/4
 
 ### Room 4 (double)
 * [Name], [arrival date], [departure date]
