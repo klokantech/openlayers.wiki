@@ -2,7 +2,7 @@
 
 March 29 - April 5, 2015
 
-### Where
+## Where
 
 [JUFA Schladming](https://www.jufa.eu/en/jufa-schladming/). Schladming is one of the bigger ski resorts in Austria. So in addition to focused work in the beautiful seminar room of the hotel, there should be plenty opportunities to have fun (skiing, apres ski, brew pub, ...).
 
