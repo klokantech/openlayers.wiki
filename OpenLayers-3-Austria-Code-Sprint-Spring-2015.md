@@ -38,8 +38,8 @@ Person: Tim Schaub, arrival 3/29, departure 4/5
 Person: [Name], arrival [date], departure [date]
 
 ### Room 3 (double)
-Person 1: [Name], [arrival date], [departure date]
-Person 2: [Name], [arrival date], [departure date]
+Person 1: Bart van den Eijnden, 3/29, 4/4
+Person 2: Andreas Hocevar, 3/29, 4/4
 
 ### Room 4 (double)
 Person 1: [Name], [arrival date], [departure date]
