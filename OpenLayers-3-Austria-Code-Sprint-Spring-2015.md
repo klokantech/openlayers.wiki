@@ -42,8 +42,8 @@ We have reservations for 2 single rooms and 4 double rooms from March 29 to Apri
 * Andreas Hocevar, arrival 3/29, departure 4/4
 
 ### Room 4 (double)
-* [Name], [arrival date], [departure date]
-* [Name], [arrival date], [departure date]
+* Guillaume Beraudo, arrival 3/29, departure 4/5
+* Tobias Sauerwein, arrival 3/29, departure 4/5
 
 ### Room 5 (double)
 * [Name], [arrival date], [departure date]
