@@ -1,5 +1,3 @@
-# OpenLayers 3 Code Sprint Spring 2015, Schladming, Austria
-
 ## When
 
 March 29 - April 5, 2015
