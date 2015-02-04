@@ -35,7 +35,7 @@ We have reservations for 2 single rooms and 4 double rooms from March 29 to Apri
 * Tim Schaub, arrival 3/29, departure 4/5
 
 ### Room 2 (single)
-* [Name], arrival [date], departure [date]
+* Éric Lemoine, arrival 3/29, departure 4/5
 
 ### Room 3 (double)
 * Bart van den Eijnden, arrival 3/29, departure 4/4
