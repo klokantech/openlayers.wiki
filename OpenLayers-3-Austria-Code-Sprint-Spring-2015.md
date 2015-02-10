@@ -6,6 +6,8 @@ March 29 - April 5, 2015
 
 [JUFA Schladming](https://www.jufa.eu/en/jufa-schladming/). Schladming is one of the bigger ski resorts in Austria. So in addition to focused work in the beautiful seminar room of the hotel, there should be plenty opportunities to have fun (skiing, apres ski, brew pub, ...).
 
+The closest airport is Salzburg. From Salzburg, there are direct [ÖBB](http://www.oebb.at/en/index.jsp) trains to Schladming. In Salzburg, buses (route #2) from the airport to the railway station run every 10-20 minutes. The hotel in Schladming is in walking distance from the railway station.
+
 ## Who
 
 The final number of participants must be provided by Feb. 20th, 2015.
@@ -56,5 +58,4 @@ We have reservations for 2 single rooms and 4 double rooms from March 29 to Apri
 ## What
 
 The main theme of the sprint is: "Making ol3 more user friendly". Topics to focus on include documentation, build process and API.
-
 
