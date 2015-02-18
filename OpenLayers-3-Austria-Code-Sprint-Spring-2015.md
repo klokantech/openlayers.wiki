@@ -52,7 +52,7 @@ We have reservations for 2 single rooms and 4 double rooms from March 29 to Apri
 * [Name], arrival [date], departure [date]
 
 ### Room 6 (double)
-* [Name], arrival [date], departure [date]
+* Victor Malaret, arrival 3/29, departure 4/5
 * [Name], arrival [date], departure [date]
 
 ## What
