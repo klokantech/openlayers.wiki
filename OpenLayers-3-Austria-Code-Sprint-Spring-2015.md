@@ -48,7 +48,7 @@ We have reservations for 2 single rooms and 4 double rooms from March 29 to Apri
 * Tobias Sauerwein, arrival 3/29, departure 4/5
 
 ### Room 5 (double)
-* [Name], arrival [date], departure [date]
+* Marc Jansen arrival 3/29, departure 4/3
 * [Name], arrival [date], departure [date]
 
 ### Room 6 (double)
