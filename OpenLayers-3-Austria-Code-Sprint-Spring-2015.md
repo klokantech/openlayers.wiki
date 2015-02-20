@@ -19,14 +19,10 @@ The final number of participants must be provided by Feb. 20th, 2015.
 * Andreas Hocevar
 * Marc Jansen
 * Eric Lemoine
+* Victor Malaret
 * Petr Pridal
 * Tobias Sauerwein
 * Tim Schaub
-
-### Potential participants:
-
-* Robert Denis
-* Victor Malaret
 
 
 ## Rooms
