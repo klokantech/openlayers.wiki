@@ -45,7 +45,7 @@ We have reservations for 2 single rooms and 4 double rooms from March 29 to Apri
 
 ### Room 5 (double)
 * Marc Jansen arrival 3/29, departure 4/3
-* [Name], arrival [date], departure [date]
+* Petr Pridal, arrival [date], departure [date]
 
 ### Room 6 (double)
 * Victor Malaret, arrival 3/29, departure 4/5
