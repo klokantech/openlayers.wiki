@@ -73,3 +73,4 @@ Ideas from Éric:
 * Binary formats for efficiently transporting large amount of vector data.
 * Improvements to the cluster source. In part. there currently is no animation, and I think this is lacking.
 * Make the API doc nicer and more convenient.
+* Update the examples on github.io on each push to master.
