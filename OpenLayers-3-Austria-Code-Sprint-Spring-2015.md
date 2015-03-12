@@ -51,6 +51,9 @@ We have reservations for 2 single rooms and 4 double rooms from March 29 to Apri
 * Victor Malaret, arrival 3/29, departure 4/5
 * [Name], arrival [date], departure [date]
 
+### Room (undetermined)
+* Björn Harrtell, arrival 4/1, departure 4/5
+
 ## What
 
 The main theme of the sprint is: "Making ol3 more user friendly". Topics to focus on include documentation, build process and API.
