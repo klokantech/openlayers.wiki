@@ -23,6 +23,7 @@ The final number of participants must be provided by Feb. 20th, 2015.
 * Petr Pridal
 * Tobias Sauerwein
 * Tim Schaub
+* Björn Harrtell
 
 
 ## Rooms
@@ -49,10 +50,8 @@ We have reservations for 2 single rooms and 4 double rooms from March 29 to Apri
 
 ### Room 6 (double)
 * Victor Malaret, arrival 3/29, departure 4/5
-* [Name], arrival [date], departure [date]
-
-### Room (undetermined)
 * Björn Harrtell, arrival 4/1, departure 4/5
+
 
 ## What
 
