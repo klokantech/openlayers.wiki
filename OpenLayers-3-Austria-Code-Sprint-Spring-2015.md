@@ -60,6 +60,7 @@ The main theme of the sprint is: "Making ol3 more user friendly". Topics to focu
 Ideas from Bart:
 
 * Support for time animations for tiled layers (https://github.com/openlayers/ol3/pull/2950)
+* Provide messages for all goog.asserts.assert statements
 
 Ideas from Éric:
 
