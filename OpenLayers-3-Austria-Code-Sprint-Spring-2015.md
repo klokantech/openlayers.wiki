@@ -68,6 +68,7 @@ Ideas from Bart:
 
 * Support for time animations for tiled layers (https://github.com/openlayers/ol3/pull/2950)
 * Provide messages for all goog.asserts.assert statements
+* Identify gaps in unit tests and fill them
 
 Ideas from Éric:
 
