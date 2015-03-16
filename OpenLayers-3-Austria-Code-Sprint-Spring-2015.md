@@ -57,6 +57,11 @@ We have reservations for 2 single rooms and 4 double rooms from March 29 to Apri
 
 The main theme of the sprint is: "Making ol3 more user friendly". Topics to focus on include documentation, build process and API.
 
+Ideas from Andreas:
+
+* Official bower distribution
+* Get single-file source of examples (including HTML, CSS and JS) for copy/paste
+
 Ideas from Bart:
 
 * Support for time animations for tiled layers (https://github.com/openlayers/ol3/pull/2950)
