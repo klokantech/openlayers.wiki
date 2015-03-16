@@ -61,6 +61,7 @@ Ideas from Andreas:
 
 * Official bower distribution
 * Get single-file source of examples (including HTML, CSS and JS) for copy/paste
+* Improve "Getting started" docs
 
 Ideas from Bart:
 
