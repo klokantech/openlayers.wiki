@@ -60,6 +60,7 @@ The main theme of the sprint is: "Making ol3 more user friendly". Topics to focu
 ### Ideas from Andreas:
 
 * Official bower distribution
+* Continue working on online build tool and server, based on https://github.com/openlayers/openlayers.github.io/pull/42.
 * Get single-file source of examples (including HTML, CSS and JS) for copy/paste
 * Improve "Getting started" docs
 * Triage, review and merge pull requests from new/occasional contributors
