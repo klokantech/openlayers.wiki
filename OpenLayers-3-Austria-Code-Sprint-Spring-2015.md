@@ -104,3 +104,10 @@ The main theme of the sprint is: "Making ol3 more user friendly". Topics to focu
  * Write a [Geobuf format](https://github.com/mapbox/geobuf)
  * Render to a single map Canvas without intermediate Canvases per raster layer
  * Discuss raster reprojection
+
+### Ideas from Björn:
+
+ * Finish GWC source implementation (useful for self-contained deploys including cached map data)
+ * Improve select event to include associated information like layer
+ * Discuss DragBox interaction when used to select with bounding box (should/could emit select events, should require less coding?)
+ * Discuss how to improve using ol3 as a dependency
