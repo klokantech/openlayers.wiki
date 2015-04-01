@@ -108,6 +108,7 @@ The main theme of the sprint is: "Making ol3 more user friendly". Topics to focu
 ### Ideas from Björn:
 
  * Finish GWC source implementation (useful for self-contained deploys including cached map data)
+ * Revisit selection logic regarding multi option
  * Improve select event to include associated information like layer
  * Write tutorial/template for browser applications that use ol3 as a dependency
  * Implement SelectBox interaction (inherit from DragBox, based on box-select example)
