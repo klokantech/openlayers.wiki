@@ -111,3 +111,4 @@ The main theme of the sprint is: "Making ol3 more user friendly". Topics to focu
  * Improve select event to include associated information like layer
  * Write tutorial/template for browser applications that use ol3 as a dependency
  * Implement SelectBox interaction (inherit from DragBox, based on box-select example)
+ * Discuss if oli and olx could be partly/fully replaced with automated process
