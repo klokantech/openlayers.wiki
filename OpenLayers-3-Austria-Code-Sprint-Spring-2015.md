@@ -114,3 +114,4 @@ The main theme of the sprint is: "Making ol3 more user friendly". Topics to focu
  * Finish GWC source implementation (useful for self-contained deploys including cached map data)
  * Write tutorial/template for browser applications that use ol3 as a dependency
  * Discuss if oli and olx could be partly/fully replaced with automated process
+ * Discuss if/when ES5 getters/setters could be used and if it's possible to use them in a backward compatible way
