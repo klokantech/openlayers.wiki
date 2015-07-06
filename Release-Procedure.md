@@ -106,6 +106,10 @@ Edit the GitHub release page for the tag to include the Markdown from the change
 
 Attach the `.zip` archive created above to the release page.
 
+### Github issues
+
+Move all open issues that are in the current milestone to the next one if needed. Close out the milestone and create a milestone for the next release.
+
 ### Notes
 
 <a name="race-condition"></a>
