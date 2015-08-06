@@ -61,8 +61,6 @@ Run the `publish.sh` task with the version number as specified in the `package.j
 
 ### Update website
 
-It is advisable to wait with this step until the cdnjs url is available (e.g. https://cdnjs.cloudflare.com/ajax/libs/ol3/3.1.0/ol.js for 3.1.0). This can take up to 24 hours.
-
 You need a local clone of the openlayers/openlayers.github.io repo, with the `build` branch checked out.
 
 First of all make sure your `build` branch is up to date.  Note that the deploy step requires that the remote is named `origin`.
