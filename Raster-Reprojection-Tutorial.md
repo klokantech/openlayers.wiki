@@ -1,8 +1,8 @@
-To be added to: http://openlayers.org/en/master/doc/tutorials/
+To be added to: http://openlayers.org/en/master/doc/tutorials/ when finished.
 
 #Intro
 
-OpenLayers 3 has an ability to display raster data from WMS, WMTS or images in different coordinate system than delivered from the server. Transformation of the map projections can happens directly in web browser.
+OpenLayers 3 has an ability to display raster data from WMS, WMTS or images in different coordinate system than delivered from the server. Transformation of the map projections can happens directly in a web browser.
 
 # Usage
 The usage in API is very simple. Just set [EPSG](http://epsg.io) code of projection on ```ol.View```.
@@ -29,10 +29,17 @@ var map = new ol.Map({
 If a source (inheriting from ```ol.source.TileImage``` or ```ol.source.Image```) has projection different from the current ```ol.View```’s projection then the reprojection happens automatically under the hood.
 
 ###More examples
-- [Raster reprojection example](http://openlayers.org/en/master/examples/reprojection.html)
-- [OpenStreetMap reprojection example](http://openlayers.org/en/master/examples/reprojection-wgs84.html)
-- [Image reprojection example](http://openlayers.org/en/master/examples/reprojection-image.html)
+
+- [Raster reprojection demo](http://klokantech.github.io/ol3/rasterreproj/final/examples/reprojection.html)
+- [OpenStreetMap to WGS84 reprojection](http://klokantech.github.io/ol3/rasterreproj/final/examples/reprojection-wgs84.html)
+- [Reprojection with EPSG.io database search](http://klokantech.github.io/ol3/rasterreproj/final/examples/reprojection-by-code.html)
+- [Image reprojection](http://klokantech.github.io/ol3/rasterreproj/final/examples/reprojection-image.html)
+
+TODO tutorial should link the merged examples:
+- [Raster reprojection demo](http://openlayers.org/en/master/examples/reprojection.html)
+- [OpenStreetMap to WGS84 reprojection](http://openlayers.org/en/master/examples/reprojection-wgs84.html)
 - [Reprojection with EPSG.io database search](http://openlayers.org/en/master/examples/reprojection-by-code.html)
+- [Image reprojection](http://openlayers.org/en/master/examples/reprojection-image.html)
 
 ###Custom projection
 The easiest way to use custom projection is to add [Proj4js](http://proj4js.org/) library to your project and then define the projection using proj4 definition string. Following example shows definition of a [British National Grid](http://epsg.io/27700):
@@ -62,13 +69,13 @@ map.setView(new ol.View({
 
 ## TileGrid and Extents 
 
-Default tilegrid - made by OL3.
+TODO Default tilegrid - made by OL3.
 
-Setting of a custom defined tilegrid (for proj4 code).
+TODO Setting of a custom defined tilegrid (for proj4 code).
 
-To limit the loading of the tiles - TileGrid extent in original srs.
+TODO To limit the loading of the tiles - TileGrid extent in original srs on the source.
 
-To limit for displaying can be set on layer in the view srs. This may be required for some of the projections.. check
+TODO To limit for displaying can be set on layer in the view srs to avoid double occurrence of reprojected maps. This may be required for some of the projections.. move here from
 https://github.com/klokantech/ol3raster/issues/14
 
 # How it runs
@@ -104,10 +111,10 @@ New constructor option will be added to ol.source.Image, ol.source.TileImage (an
 
 # Advanced 
 
-Define (```ol.ENABLE_RASTER_REPROJECTION```) to enable/disable the reprojection at compile-time.
+TODO Define (```ol.ENABLE_RASTER_REPROJECTION```) to enable/disable the reprojection at compile-time.
 
-Limits for triangulation - threshold set on each source constructor (details), always maximal 10x dividing the tile.
+TODO Limits for triangulation - threshold set on each source constructor (details), always maximal 10x dividing the tile.
 
-Resolution calculations - the number of tiles requested. Link.
+TODO Resolution calculations - the number of tiles requested. Link.
 
-Enforced resolutions at given layer - link to Ordnance Survey OpenSpace tiles example.
+TODO Enforced resolutions at given layer - link to Ordnance Survey OpenSpace tiles example.
