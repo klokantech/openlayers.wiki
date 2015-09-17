@@ -75,8 +75,15 @@ TODO Setting of a custom defined tilegrid (for proj4 code).
 
 TODO To limit the loading of the tiles - TileGrid extent in original srs on the source.
 
-TODO To limit for displaying can be set on layer in the view srs to avoid double occurrence of reprojected maps. This may be required for some of the projections.. move here from
-https://github.com/klokantech/ol3raster/issues/14
+**Limit visibility of reprojected map by extent**
+
+The reprojection algorithm uses inverse transformation (from *view projection* to *data projection*). For certain coordinate systems this can result in a "double occurrence" of the source data on a map. For example, when reprojecting a map of Switzerland from EPSG:21781 to 3857, it is displayed twice: once at the proper place in Europe, but also in the Pacific Ocean near the New Zealand.
+
+<img src="https://cloud.githubusercontent.com/assets/59284/9271721/65013f14-427c-11e5-91b8-7f6cce2db616.png" alt="Double occurrence of a reprojected map" width="400" />
+
+Although this is mathematically correct behaviour of the inverse transformation, visibility of the map on multiple places is not expected by users. A possible general solution would be to calculate for every vertex the forward transformation as well - but this could significantly decrease performance (especially for certain transformations).
+
+Therefore a recommended workaround is to define a proper visible extent on the `ol.layer.Tile` in the view projection. Setting of such limit is demonstrated in the reprojection demo example.
 
 # How it runs
 
