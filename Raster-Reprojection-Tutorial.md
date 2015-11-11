@@ -2,7 +2,7 @@ To be added to: http://openlayers.org/en/master/doc/tutorials/ when finished.
 
 #Intro
 
-OpenLayers 3 has an ability to display raster data from WMS, WMTS or images in different coordinate system than delivered from the server. Transformation of the map projections can happens directly in a web browser.
+OpenLayers 3 has an ability to display raster data from WMS, WMTS or images in different coordinate system than delivered from the server. Transformation of the map projections can happen directly in a web browser.
 
 # Usage
 The usage in API is very simple. Just set [EPSG](http://epsg.io) code of projection on ```ol.View```.
@@ -26,16 +26,10 @@ var map = new ol.Map({
   })]
 });
 ```
-If a source (inheriting from ```ol.source.TileImage``` or ```ol.source.Image```) has projection different from the current ```ol.View```’s projection then the reprojection happens automatically under the hood.
+If a source (based on ```ol.source.TileImage``` or ```ol.source.Image```) has projection different from the current ```ol.View```’s projection then the reprojection happens automatically under the hood.
 
 ###More examples
 
-- [Raster reprojection demo](http://klokantech.github.io/ol3/rasterreproj/final/examples/reprojection.html)
-- [OpenStreetMap to WGS84 reprojection](http://klokantech.github.io/ol3/rasterreproj/final/examples/reprojection-wgs84.html)
-- [Reprojection with EPSG.io database search](http://klokantech.github.io/ol3/rasterreproj/final/examples/reprojection-by-code.html)
-- [Image reprojection](http://klokantech.github.io/ol3/rasterreproj/final/examples/reprojection-image.html)
-
-TODO tutorial should link the merged examples:
 - [Raster reprojection demo](http://openlayers.org/en/master/examples/reprojection.html)
 - [OpenStreetMap to WGS84 reprojection](http://openlayers.org/en/master/examples/reprojection-wgs84.html)
 - [Reprojection with EPSG.io database search](http://openlayers.org/en/master/examples/reprojection-by-code.html)
@@ -45,7 +39,7 @@ TODO tutorial should link the merged examples:
 The easiest way to use custom projection is to add [Proj4js](http://proj4js.org/) library to your project and then define the projection using proj4 definition string. Following example shows definition of a [British National Grid](http://epsg.io/27700):
 
 ``` html
-<script type="text/javascript" src="http://cdnjs.cloudflare.com/ajax/libs/proj4js/2.3.6/proj4.js"></script>
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/proj4js/2.3.12/proj4.js"></script>
 ```
 
 ``` javascript
@@ -68,24 +62,25 @@ map.setView(new ol.View({
 ```
 
 ## TileGrid and Extents 
+When reprojection is needed, new tiles in the required projection are created from the original tiles.
+The TileGrid of the reprojected tiles is by default internally constructed using `ol.tilegrid.getForProjection(projection)`.
+The projection should have extent defined for this to work properly.
 
-TODO Default tilegrid - made by OL3.
-
-TODO Setting of a custom defined tilegrid (for proj4 code).
-
-TODO To limit the loading of the tiles - TileGrid extent in original srs on the source.
+Alternatively, a custom TileGrid can be constructed manually and set on the source instance using `ol.source.TileImage#setTileGridForProjection(projection, tilegrid)`.
+This TileGrid will then be used when reprojecting to the specified projection instead of creating the default one.
+In certain cases, this can be used to optimize performance (by tweaking tile sizes) or visual quality (by specifying resolutions).
 
 **Limit visibility of reprojected map by extent**
 
-The reprojection algorithm uses inverse transformation (from *view projection* to *data projection*). For certain coordinate systems this can result in a "double occurrence" of the source data on a map. For example, when reprojecting a map of Switzerland from EPSG:21781 to 3857, it is displayed twice: once at the proper place in Europe, but also in the Pacific Ocean near the New Zealand.
+The reprojection algorithm uses inverse transformation (from *view projection* to *data projection*). For certain coordinate systems this can result in a "double occurrence" of the source data on a map. For example, when reprojecting a map of Switzerland from EPSG:21781 to EPSG:3857, it is displayed twice: once at the proper place in Europe, but also in the Pacific Ocean near the New Zealand.
 
 <img src="https://cloud.githubusercontent.com/assets/59284/9271721/65013f14-427c-11e5-91b8-7f6cce2db616.png" alt="Double occurrence of a reprojected map" width="400" />
 
-Although this is mathematically correct behaviour of the inverse transformation, visibility of the map on multiple places is not expected by users. A possible general solution would be to calculate for every vertex the forward transformation as well - but this could significantly decrease performance (especially for certain transformations).
+Although this is mathematically correct behavior of the inverse transformation, visibility of the map on multiple places is not expected by users. A possible general solution would be to calculate for every vertex the forward transformation as well - but this could significantly decrease performance (especially for certain transformations).
 
 Therefore a recommended workaround is to define a proper visible extent on the `ol.layer.Tile` in the view projection. Setting of such limit is demonstrated in the reprojection demo example.
 
-# How it runs
+# How it works
 
 The reprojection process will be based on triangles -- the target raster will be divided into a limited number of triangles with vertices transformed using proj4js. The reprojection of pixels inside the triangle extent will be approximated with an affine transformation (with rendering hw-accelerated by the canvas 2d context):
 ![ol3raster-triangulation](https://cloud.githubusercontent.com/assets/59284/7699457/4d099f62-fe18-11e4-814d-da0c19a6f1b2.jpg)
@@ -101,7 +96,7 @@ The error is going to be minimized by the number of triangles used. Error could 
 
 ![iterative-triangulation](https://cloud.githubusercontent.com/assets/59284/7699463/5a8c75ba-fe18-11e4-94a4-db173f6ff0ab.png)
 
-Debug on triangulation can be done by: `setRenderReporojectionEdges()`
+For debugging, rendering of the reprojection edges can be enabled by `ol.source.TileImage#setRenderReporojectionEdges(true)`
 
 ###Dynamic triangulation
 Some transformations will require more detailed triangulation network
