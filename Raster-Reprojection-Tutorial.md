@@ -2,10 +2,10 @@ To be added to: http://openlayers.org/en/master/doc/tutorials/ when finished.
 
 #Intro
 
-OpenLayers 3 has an ability to display raster data from WMS, WMTS or images in different coordinate system than delivered from the server. Transformation of the map projections can happen directly in a web browser.
+OpenLayers 3 has an ability to display raster data from various sources (including WMS, WMTS, static images or many other) in different coordinate system than delivered from the server. Transformation of the map projections can happen directly in a web browser.
 
 # Usage
-The usage in API is very simple. Just set [EPSG](http://epsg.io) code of projection on ```ol.View```.
+The usage in API is very simple. Just specify proper projection (using [EPSG](http://epsg.io) code) on `ol.View`:
 ``` javascript
 var map = new ol.Map({
   target: 'map',
@@ -26,10 +26,9 @@ var map = new ol.Map({
   })]
 });
 ```
-If a source (based on ```ol.source.TileImage``` or ```ol.source.Image```) has projection different from the current ```ol.View```’s projection then the reprojection happens automatically under the hood.
+If a source (based on `ol.source.TileImage` or `ol.source.Image`) has projection different from the current `ol.View`’s projection then the reprojection happens automatically under the hood.
 
 ###More examples
-
 - [Raster reprojection demo](http://openlayers.org/en/master/examples/reprojection.html)
 - [OpenStreetMap to WGS84 reprojection](http://openlayers.org/en/master/examples/reprojection-wgs84.html)
 - [Reprojection with EPSG.io database search](http://openlayers.org/en/master/examples/reprojection-by-code.html)
@@ -62,7 +61,7 @@ map.setView(new ol.View({
 ```
 
 ## TileGrid and Extents 
-When reprojection is needed, new tiles in the required projection are created from the original tiles.
+When reprojection is needed, new tiles (in the required projection) are created from the original tiles.
 The TileGrid of the reprojected tiles is by default internally constructed using `ol.tilegrid.getForProjection(projection)`.
 The projection should have extent defined (see above) for this to work properly.
 
@@ -82,7 +81,7 @@ Therefore a recommended workaround is to define a proper visibility extent on th
 
 # How it works
 
-The reprojection process is be based on triangles -- the target raster is be divided into a limited number of triangles with vertices transformed using `ol.proj` capabilities ([proj4js](http://proj4js.org/) is usually utilized).
+The reprojection process is based on triangles -- the target raster is be divided into a limited number of triangles with vertices transformed using `ol.proj` capabilities ([proj4js](http://proj4js.org/) is usually utilized to define custom transformations).
 The reprojection of pixels inside the triangle is approximated with an affine transformation (with rendering hardware-accelerated by the canvas 2d context):
 ![ol3raster-triangulation](https://cloud.githubusercontent.com/assets/59284/7699457/4d099f62-fe18-11e4-814d-da0c19a6f1b2.jpg)
 
@@ -101,15 +100,6 @@ Since some transformations require more detail triangulation network, the dynami
 
 ![iterative-triangulation](https://cloud.githubusercontent.com/assets/59284/7699463/5a8c75ba-fe18-11e4-94a4-db173f6ff0ab.png)
 
-We will implement dynamic triangulation process to use variable number of triangles depending on the properties of the projections:
-- transform target extent corners
-- calculate error in the center of the extent (affine transformations vs proj)
-- if higher than error threshold (in pixels), subdivided further (more triangles created)
-- recursively repeated until the threshold is met
-
-New define (```ol.DEFAULT_RASTER_REPROJECTION_ERROR_THRESHOLD```) will be added to specify the acceptable reprojection error at compile-time (default value is to be determined). The value will be in pixels.
-New constructor option will be added to ol.source.Image, ol.source.TileImage (and subclasses) so the developer can override the default error threshold at construction time.
-
 For debugging, rendering of the reprojection edges can be enabled by `ol.source.TileImage#setRenderReporojectionEdges(true)`.
 
 # Advanced
@@ -125,5 +115,5 @@ In case different threshold needs to be defined for different sources, `reprojec
 When determining source tiles that need to be loaded, the ideal source resolution needs to be calculated.
 The `ol.reproj.calculateSourceResolution(sourceProj, targetProj, targetCenter, targetResolution)` function calculates the ideal value in order to achieve pixel mapping as close as possible to 1:1 during reprojection, which is then used to select proper zoom level from the source.
 
-It is, however, generally not practical to use the same source zoom level for the whole target zoom level -- different projections can have significantly different resolution in different parts of the world (e.g. polar regions in EPSG:3857 vs EPSG:4326) and enforcing single resolution would result in some tiles being scaled up/down, possibly requiring huge number of source tiles to be loaded.
-Therefore, the resolution mapping is calculated per reprojected tile.
+It is, however, generally not practical to use the same source zoom level for the whole target zoom level -- different projections can have significantly different resolutions in different parts of the world (e.g. polar regions in EPSG:3857 vs EPSG:4326) and enforcing single resolution would result in some tiles being scaled up/down, possibly requiring huge number of source tiles to be loaded.
+Therefore, the resolution mapping is calculated for each reprojected tile separately (in the middle of the tile extent).
