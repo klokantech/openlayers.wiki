@@ -2,7 +2,7 @@ To be added to: http://openlayers.org/en/master/doc/tutorials/ when finished.
 
 #Intro
 
-OpenLayers 3 has an ability to display raster data from various sources (including WMS, WMTS, static images or many other) in different coordinate system than delivered from the server. Transformation of the map projections can happen directly in a web browser.
+OpenLayers 3 has an ability to display raster data from various sources (including WMS, WMTS, static images and many other) in different coordinate system than delivered from the server. Transformation of the map projections can happen directly in a web browser.
 
 # Usage
 The usage in API is very simple. Just specify proper projection (using [EPSG](http://epsg.io) code) on `ol.View`:
@@ -61,7 +61,7 @@ map.setView(new ol.View({
 ```
 
 ## TileGrid and Extents 
-When reprojection is needed, new tiles (in the required projection) are created from the original tiles.
+When reprojection is needed, new tiles (in the target projection) are created from the original tiles.
 The TileGrid of the reprojected tiles is by default internally constructed using `ol.tilegrid.getForProjection(projection)`.
 The projection should have extent defined (see above) for this to work properly.
 
@@ -69,7 +69,7 @@ Alternatively, a custom TileGrid can be constructed manually and set on the sour
 This TileGrid will then be used when reprojecting to the specified projection instead of creating the default one.
 In certain cases, this can be used to optimize performance (by tweaking tile sizes) or visual quality (by specifying resolutions).
 
-**Limit visibility of reprojected map by extent**
+###Limit visibility of reprojected map by extent
 
 The reprojection algorithm uses inverse transformation (from *view projection* to *data projection*). For certain coordinate systems this can result in a "double occurrence" of the source data on a map. For example, when reprojecting a map of Switzerland from EPSG:21781 to EPSG:3857, it is displayed twice: once at the proper place in Europe, but also in the Pacific Ocean near the New Zealand.
 
@@ -108,7 +108,7 @@ For debugging, rendering of the reprojection edges can be enabled by `ol.source.
 In case you are creating a custom build and do not need the reprojection code, you can reduce the build size by setting `ol.ENABLE_RASTER_REPROJECTION` to `false`, which completely disables the reprojection support. See [Custom builds](custom-builds.html#defines) tutorial to see how to do this.
 
 ### Triangulation precision threshold
-The default [triangulation error threshold](#dynamic-triangulation) in pixels is given by `ol.DEFAULT_RASTER_REPROJECTION_ERROR_THRESHOLD`.
+The default [triangulation error threshold](#dynamic-triangulation) in pixels is given by `ol.DEFAULT_RASTER_REPROJECTION_ERROR_THRESHOLD` (0.5 pixel).
 In case different threshold needs to be defined for different sources, `reprojectionErrorThreshold` option can be passed when constructing tile image source.
 
 ### Resolution calculation
