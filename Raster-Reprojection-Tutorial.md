@@ -69,16 +69,6 @@ Alternatively, a custom target TileGrid can be constructed manually and set on t
 This TileGrid will then be used when reprojecting to the specified projection instead of creating the default one.
 In certain cases, this can be used to optimize performance (by tweaking tile sizes) or visual quality (by specifying resolutions).
 
-###Limit visibility of reprojected map by extent
-
-The reprojection algorithm uses inverse transformation (from *view projection* to *data projection*). For certain coordinate systems this can result in a "double occurrence" of the source data on a map. For example, when reprojecting a map of Switzerland from EPSG:21781 to EPSG:3857, it is displayed twice: once at the proper place in Europe, but also in the Pacific Ocean near the New Zealand, on the opposite side of the globe.
-
-<img src="https://cloud.githubusercontent.com/assets/59284/9271721/65013f14-427c-11e5-91b8-7f6cce2db616.png" alt="Double occurrence of a reprojected map" width="400" />
-
-Although this is mathematically correct behavior of the inverse transformation, visibility of the map on multiple places is not expected by users. A possible general solution would be to calculate the forward transformation for every vertex as well - but this would significantly decrease performance (especially for computationally expensive transformations).
-
-Therefore a recommended workaround is to define a proper visibility extent on the `ol.layer.Tile` in the view projection. Setting of such limit is demonstrated in the [reprojection demo example](http://openlayers.org/en/master/examples/reprojection.html).
-
 # How it works
 
 The reprojection process is based on triangles -- the target raster is be divided into a limited number of triangles with vertices transformed using `ol.proj` capabilities ([proj4js](http://proj4js.org/) is usually utilized to define custom transformations).
@@ -111,6 +101,16 @@ In case you are creating a custom build of OpenLayers and do not need the reproj
 ### Triangulation precision threshold
 The default [triangulation error threshold](#dynamic-triangulation) in pixels is given by `ol.DEFAULT_RASTER_REPROJECTION_ERROR_THRESHOLD` (0.5 pixel).
 In case different threshold needs to be defined for different sources, `reprojectionErrorThreshold` option can be passed when constructing tile image source.
+
+###Limiting visibility of reprojected map by extent
+
+The reprojection algorithm uses inverse transformation (from *view projection* to *data projection*). For certain coordinate systems this can result in a "double occurrence" of the source data on a map. For example, when reprojecting a map of Switzerland from EPSG:21781 to EPSG:3857, it is displayed twice: once at the proper place in Europe, but also in the Pacific Ocean near the New Zealand, on the opposite side of the globe.
+
+<img src="https://cloud.githubusercontent.com/assets/59284/9271721/65013f14-427c-11e5-91b8-7f6cce2db616.png" alt="Double occurrence of a reprojected map" width="400" />
+
+Although this is mathematically correct behavior of the inverse transformation, visibility of the map on multiple places is not expected by users. A possible general solution would be to calculate the forward transformation for every vertex as well - but this would significantly decrease performance (especially for computationally expensive transformations).
+
+Therefore a recommended workaround is to define a proper visibility extent on the `ol.layer.Tile` in the view projection. Setting of such limit is demonstrated in the [reprojection demo example](http://openlayers.org/en/master/examples/reprojection.html).
 
 ### Resolution calculation
 When determining source tiles to load, the ideal source resolution needs to be calculated.
