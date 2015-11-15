@@ -118,3 +118,5 @@ The `ol.reproj.calculateSourceResolution(sourceProj, targetProj, targetCenter, t
 
 It is, however, generally not practical to use the same source zoom level for the whole target zoom level -- different projections can have significantly different resolutions in different parts of the world (e.g. polar regions in EPSG:3857 vs EPSG:4326) and enforcing single resolution for whole zoom level would result in some tiles being scaled up/down, possibly requiring huge number of source tiles to be loaded.
 Therefore, the resolution mapping is calculated for each reprojected tile separately (in the middle of the tile extent).
+
+An example of custom resolution calculation is visible under ticket [#4124](https://github.com/openlayers/ol3/issues/4124) 
